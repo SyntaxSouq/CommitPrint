@@ -42,12 +42,33 @@ Rich tables, an ASCII heatmap, JSON reports and severity-based exit codes. It ne
 
 ## Install
 
-Python 3.11+ and Git are required. No Homebrew tap exists (planned).
+Python 3.11+ and Git. CommitPrint is **not published on PyPI**, so you install it from
+this repository. `scan` and `fix` run entirely offline; only `user` (which audits your
+public GitHub activity) needs a personal access token.
+
+### Easiest — one command (if you already have `pipx`)
 
 ```sh
+pipx install git+https://github.com/SyntaxSouq/CommitPrint.git
+```
+
+### Step-by-step (from a fresh Debian/Ubuntu terminal)
+
+```sh
+# 1. tools
+sudo apt update && sudo apt install -y git python3 python3-pip pipx
+pipx ensurepath            # close and reopen the terminal once
+# 2. download + install
 git clone https://github.com/SyntaxSouq/CommitPrint.git
-cd commitprint
-uv tool install .  # or: pipx install .
+cd CommitPrint
+pipx install .             # or: uv tool install .
+```
+
+### Check
+
+```sh
+commitprint --help
+commitprint scan .         # audit the current repository
 ```
 
 ## Usage
