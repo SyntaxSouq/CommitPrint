@@ -4,7 +4,7 @@
 <p align="center">
 <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 <a href="https://pypi.org/project/commitprint/"><img alt="PyPI" src="https://img.shields.io/pypi/v/commitprint"></a>
-<a href="https://github.com/SyntaxSouq/commitprint/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/SyntaxSouq/commitprint/ci.yml?branch=main"></a>
+<a href="https://github.com/SyntaxSouq/CommitPrint/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/SyntaxSouq/CommitPrint/ci.yml?branch=main"></a>
 <img alt="Python" src="https://img.shields.io/badge/python-3.11%2B-blue">
 </p>
 <p align="center"><img src="assets/demo.gif" alt="Synthetic repository self-audit with exposed example.org email" width="820"><br><sub>Generated from synthetic data by scripts/make_assets.py.</sub></p>
@@ -45,7 +45,7 @@ Rich tables, an ASCII heatmap, JSON reports and severity-based exit codes. It ne
 Python 3.11+ and Git are required. No Homebrew tap exists (planned).
 
 ```sh
-git clone https://github.com/SyntaxSouq/commitprint.git
+git clone https://github.com/SyntaxSouq/CommitPrint.git
 cd commitprint
 uv tool install .  # or: pipx install .
 ```
@@ -75,7 +75,7 @@ steps:
   - uses: actions/checkout@v4
     with:
       fetch-depth: 0
-  - uses: SyntaxSouq/commitprint@v0.1.0
+  - uses: SyntaxSouq/CommitPrint@v0.1.0
     with:
       fail-on: high
 ```
@@ -88,7 +88,7 @@ Self-audit only. Local `scan` makes no network requests; `user` contacts GitHub 
 
 ## Stack context
 
-**Rotate → Automate → Verify → Prevent**: [ShadowShift](https://github.com/SyntaxSouq/ShadowShift) rotates; [GNOME extensions](https://github.com/SyntaxSouq/gnome-extensions) and this Action automate; [TraceZero](https://github.com/SyntaxSouq/tracezero), CommitPrint and [Unvoice](https://github.com/SyntaxSouq/unvoice) verify. ClipSentry and TunnelGuard are roadmap items only.
+**Rotate → Automate → Verify → Prevent**: [ShadowShift](https://github.com/SyntaxSouq/ShadowShift) rotates; [GNOME extensions](https://github.com/SyntaxSouq/Gnome-Extensions) and this Action automate; [TraceZero](https://github.com/SyntaxSouq/TraceZero), CommitPrint and [Unvoice](https://github.com/SyntaxSouq/Unvoice) verify. ClipSentry and TunnelGuard are roadmap items only.
 
 ## Roadmap
 
